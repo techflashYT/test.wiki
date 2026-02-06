@@ -1,1 +1,1 @@
-aaa [[balls|aaa \| bbb]]
+aaa [[balls|aaa-|-bbb]]
