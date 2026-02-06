@@ -1,1 +1,1 @@
-aaa [foo](bbb | aaa)
+aaa [[balls|aaa | bbb]]
