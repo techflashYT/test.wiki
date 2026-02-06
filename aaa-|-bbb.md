@@ -1,1 +1,1 @@
-aaa [[balls|aaa-|-bbb]]
+aaa [balls](https://github.com/techflashYT/test/wiki/bbb-%7C-aaa)
